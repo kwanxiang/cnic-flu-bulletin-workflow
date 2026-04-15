@@ -1,0 +1,5 @@
+scope,n_reports,parser_success_n,parser_success_pct,report_issue_n,report_issue_pct,ili_pct_south_n,ili_pct_south_pct,ili_pct_north_n,ili_pct_north_pct,n_test_total_n,n_test_total_pct,n_pos_south_n,n_pos_south_pct,n_pos_north_n,n_pos_north_pct
+overall,369,369,100.0,368,99.7,369,100.0,369,100.0,369,100.0,369,100.0,363,98.4
+pre_covid,49,49,100.0,49,100.0,49,100.0,49,100.0,49,100.0,49,100.0,49,100.0
+covid,154,154,100.0,153,99.4,154,100.0,154,100.0,154,100.0,154,100.0,148,96.1
+post_covid,166,166,100.0,166,100.0,166,100.0,166,100.0,166,100.0,166,100.0,166,100.0

@@ -1,0 +1,3 @@
+region,horizon,model,validation_type,season,train_end,window_start,window_end,AUC,PR_AUC,F1,Brier,ECE,n_alert,n_total,n_review,review_rate,review_weeks_per_100,tp,fp,fn,tn,precision,recall,specificity,npv,false_review_weeks_per_100
+south,4,XGBoost_classifier,frozen_preseason_train,2025-2026,2025-09-22,2025-09-29,2026-03-30,0.897,0.954,0.889,0.0982,0.1231,14,23,13,0.565,56.5,12,1,2,8,0.923,0.857,0.889,0.8,4.3
+north,4,XGBoost_classifier,frozen_preseason_train,2025-2026,2025-09-22,2025-09-29,2026-03-30,0.8,0.922,0.828,0.1842,0.2594,15,23,14,0.609,60.9,12,2,3,6,0.857,0.8,0.75,0.667,8.7

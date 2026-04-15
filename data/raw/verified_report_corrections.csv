@@ -1,0 +1,3 @@
+filename,start_date,year,week,n_test_south,n_pos_south,pos_rate_south,n_test_north,n_pos_north,pos_rate_north,n_test_total,n_pos_total,pos_rate_total
+202452.pdf,2024-12-23,2024,52,8628,2115,24.5,8429,2768,32.8,17057,4883,28.6
+202547.pdf,2025-11-17,2025,47,11498,4476,38.9,10362,4459,43.0,21860,8935,40.9

@@ -1,0 +1,5 @@
+region,review_rate_target,review_weeks_per_100,n_review,tp,precision,recall,probability_threshold
+south,0.2,20.0,31,31,1.0,0.596,0.9703
+south,0.3,30.0,46,45,0.978,0.865,0.8766
+north,0.2,20.0,32,32,1.0,0.604,0.9663
+north,0.3,30.0,47,44,0.936,0.83,0.8385

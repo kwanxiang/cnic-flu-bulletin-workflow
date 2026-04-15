@@ -1,0 +1,5 @@
+region,scope,n_total,n_event,n_review,review_rate,review_weeks_per_100,tp,fp,fn,tn,precision,recall,specificity,npv,false_review_weeks_per_100
+south,aggregate,154,52,56,0.364,36.4,49,7,3,95,0.875,0.942,0.931,0.969,4.5
+south,2025-2026,23,14,14,0.609,60.9,13,1,1,8,0.929,0.929,0.889,0.889,4.3
+north,aggregate,158,53,56,0.354,35.4,47,9,6,96,0.839,0.887,0.914,0.941,5.7
+north,2025-2026,23,15,14,0.609,60.9,12,2,3,6,0.857,0.8,0.75,0.667,8.7

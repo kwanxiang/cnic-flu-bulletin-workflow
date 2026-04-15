@@ -1,0 +1,8 @@
+field,n_checked,n_match,exact_match_rate_pct
+ili_pct_north,10,10,100.0
+ili_pct_south,10,10,100.0
+n_pos_north,10,10,100.0
+n_pos_south,10,10,100.0
+n_test_total,10,10,100.0
+report_issue,10,10,100.0
+overall,60,60,100.0

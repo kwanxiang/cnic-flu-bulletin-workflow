@@ -1,0 +1,7 @@
+region,percentile,n_transition,xgboost_mae,naive_mae,delta_mae_pct
+south,70,62,0.4878,0.6267,22.2
+south,75,52,0.4932,0.7123,30.8
+south,80,43,0.5578,0.8087,31.0
+north,70,59,0.3491,0.5035,30.7
+north,75,47,0.4020,0.6031,33.3
+north,80,41,0.4357,0.6674,34.7
